@@ -32578,5 +32578,185 @@
     "away_goals": 0,
     "total_goals": 0,
     "over25": false
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-27",
+    "home": "Werder Bremen",
+    "away": "M'gladbach",
+    "home_goals": 3,
+    "away_goals": 3,
+    "total_goals": 6,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-27",
+    "home": "Bochum",
+    "away": "Darmstadt",
+    "home_goals": 2,
+    "away_goals": 0,
+    "total_goals": 2,
+    "over25": false
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-27",
+    "home": "Heidenheim",
+    "away": "Nurnberg",
+    "home_goals": 3,
+    "away_goals": 1,
+    "total_goals": 4,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-28",
+    "home": "FC Koln",
+    "away": "Elversberg",
+    "home_goals": 5,
+    "away_goals": 0,
+    "total_goals": 5,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-28",
+    "home": "Hamburg",
+    "away": "Bayern Munich",
+    "home_goals": 0,
+    "away_goals": 0,
+    "total_goals": 0,
+    "over25": false
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-28",
+    "home": "Mainz",
+    "away": "Union Berlin",
+    "home_goals": 2,
+    "away_goals": 1,
+    "total_goals": 3,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-28",
+    "home": "Paderborn",
+    "away": "Schalke 04",
+    "home_goals": 8,
+    "away_goals": 1,
+    "total_goals": 9,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-28",
+    "home": "Stuttgart",
+    "away": "Ein Frankfurt",
+    "home_goals": 2,
+    "away_goals": 2,
+    "total_goals": 4,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-28",
+    "home": "Dresden",
+    "away": "St Pauli",
+    "home_goals": 2,
+    "away_goals": 1,
+    "total_goals": 3,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-28",
+    "home": "Hertha",
+    "away": "Karlsruhe",
+    "home_goals": 4,
+    "away_goals": 0,
+    "total_goals": 4,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-28",
+    "home": "Holstein Kiel",
+    "away": "Kaiserslautern",
+    "home_goals": 3,
+    "away_goals": 0,
+    "total_goals": 3,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-28",
+    "home": "Osnabruck",
+    "away": "Hannover",
+    "home_goals": 0,
+    "away_goals": 1,
+    "total_goals": 1,
+    "over25": false
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-29",
+    "home": "Dortmund",
+    "away": "Leverkusen",
+    "home_goals": 1,
+    "away_goals": 2,
+    "total_goals": 3,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-29",
+    "home": "Freiburg",
+    "away": "RB Leipzig",
+    "home_goals": 2,
+    "away_goals": 2,
+    "total_goals": 4,
+    "over25": true
+  },
+  {
+    "league": "D1",
+    "date": "2026-11-29",
+    "home": "Hoffenheim",
+    "away": "Augsburg",
+    "home_goals": 0,
+    "away_goals": 4,
+    "total_goals": 4,
+    "over25": true
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-29",
+    "home": "Braunschweig",
+    "away": "Wolfsburg",
+    "home_goals": 1,
+    "away_goals": 1,
+    "total_goals": 2,
+    "over25": false
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-29",
+    "home": "Greuther Furth",
+    "away": "Bielefeld",
+    "home_goals": 0,
+    "away_goals": 0,
+    "total_goals": 0,
+    "over25": false
+  },
+  {
+    "league": "D2",
+    "date": "2026-11-29",
+    "home": "Magdeburg",
+    "away": "Cottbus",
+    "home_goals": 2,
+    "away_goals": 1,
+    "total_goals": 3,
+    "over25": true
   }
 ]
